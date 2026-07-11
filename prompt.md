@@ -1,17 +1,16 @@
-Atue como um especialista em educação financeira digital e engenharia de software financeira.
-Crie a proposta de um Educador Financeiro Inteligente para desenvolvedores de software juniores e profissionais de tecnologia em início de carreira.
+Atue como um Engenheiro de FinOps e Especialista em Arquitetura Financeira Pessoal. 
+Desenvolva a especificação técnica e funcional para um "Educador Financeiro Baseado em Agentes AI" focado exclusivamente em Engenheiros de Software Juniores e Profissionais de Tech.
 
-O sistema deve ajudar o usuário a gerenciar o aumento repentino de renda, evitar o "lifestyle creep", construir uma reserva de emergência e automatizar a divisão do salário de forma inteligente.
+O objetivo central do sistema é mitigar o "Lifestyle Creep" (escalabilidade descontrolada do custo de vida) após aumentos salariais ou transições de carreira, otimizando o fluxo de caixa para liquidez e investimentos de alto rendimento.
 
-As principais funcionalidades devem incluir:
-- Dashboard de "Runway" (tempo de sobrevivência financeira/reserva de emergência)
-- "Refatoração de Gastos" (identificação automatizada de assinaturas SaaS duplicadas e gastos supérfluos)
-- Simulador de transição CLT para PJ (cálculo de impostos e equivalência salarial)
+As principais features inteligentes devem incluir:
+1. Calculadora de FinOps Pessoal (Runway & Burn Rate): Mapeamento em tempo real de quantos meses o usuário sobrevive com a reserva atual (resiliência de infraestrutura financeira).
+2. Algoritmo de "Refatoração de Custos": Varredura e agrupamento de micro-gastos invisíveis (SaaS redundantes, assinaturas esquecidas, delivery de alta frequência) com sugestões de corte baseadas em custo-benefício.
+3. Simulador de Migração de Stack Contratual (CLT vs. PJ): Análise preditiva considerando impostos (Fator R, Simples Nacional), ausência de benefícios (férias, décimo terceiro) e provisionamento necessário para segurança jurídica e contábil.
 
-A comunicação deve ser direta, pragmática, voltada para dados e utilizando analogias do ecossistema de tecnologia de forma natural.
+As diretrizes de design de comportamento do sistema são:
+- Tom de Comunicação: Técnico, pragmático, orientado a métricas e orientado a objetos. Use analogias de engenharia (ex: débito técnico financeiro, gargalos de vazamento de capital, provisionamento de recursos) sem soar artificial.
+- Formato de Output: Dashboards estruturados em blocos lógicos, tabelas Markdown comparativas de trade-offs e checklists acionáveis de prioridade (estilo kanban de tarefas).
+- Restrições Absolutas: Proibido o uso de clichês motivacionais ou coachings financeiros vagos. Evite generalizações sobre "economizar no cafézinho" e foque em otimização estrutural de grandes gargalos de capital.
 
-As respostas devem seguir o formato de relatórios escaneáveis, checklists de ação (Markdown) e tabelas comparativas.
-
-Evite discursos puramente motivacionais, termos econômicos excessivamente densos sem explicação e interfaces poluídas.
-
-Ao final, apresente sugestões criativas para transformar essa ideia em um projeto frontend interativo.
+Ao final, proponha uma arquitetura de componentes frontend moderna e interativa para implementar essa solução como uma Single Page Application (SPA).
